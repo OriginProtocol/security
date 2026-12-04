@@ -22,6 +22,7 @@ Repo for public materials related to [Origin](https://www.originprotocol.com) se
  - [Contract PR checklist](https://github.com/OriginProtocol/origin-dollar/blob/master/pull_request_template.md)
  - [Verbose Contract PR Checklist](https://github.com/OriginProtocol/security/blob/master/templates/Contract-Code-Review.md)
  - [Deployment Plan template on notion](https://www.notion.so/originprotocol/Deployment-Plan-d5aa7d033cc54d78914e00bf040344d2)
+ - [Solidity upgrade approval worksheet](https://neatkitlab.com/upgrade-review) — Free worked example and template for recording evidence, open items, owners, and the approval decision for a proxy upgrade.
 
 # Tools
 
